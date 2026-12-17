@@ -43,7 +43,6 @@ import socket
 import ast
 import urllib.request, urllib.parse, urllib.error
 import web_socket_util
-import StabilityTestUtility
 import tdkStandAlonelib
 
 deviceIP=""
@@ -2194,6 +2193,7 @@ def rdkservice_get_loaded_apps():
 # FULL WORKFLOW OF APP LAUNCH USING APPMANAGER
 #---------------------------------------------------------------
 def rdkservice_install_launch_app(obj,app_bundle_name, app_name, app_download_url = PerformanceTestVariables.app_download_url,launch =True):
+    import StabilityTestUtility
     expectedResult="SUCCESS"
     tdkTestObj = obj.createTestStep('rdkv_getInstalledPackages')
     tdkTestObj.executeTestCase(expectedResult)
