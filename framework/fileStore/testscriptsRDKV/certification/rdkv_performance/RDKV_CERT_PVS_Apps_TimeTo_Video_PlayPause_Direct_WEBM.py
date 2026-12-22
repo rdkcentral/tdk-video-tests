@@ -48,7 +48,7 @@
   <skip>false</skip>
   <!--  -->
   <box_types>
-    <box_type>Video_Accelerator</box_type>
+    <box_type>IPSTB</box_type>
     <!--  -->
   </box_types>
   <rdk_versions>
@@ -59,7 +59,7 @@
     <test_case_id>RDKV_PERFORMANCE_116</test_case_id>
     <test_objective>This script is to get the performance of the Lightning application by calculating the time taken for play and pause operations of direct webm video.</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. Wpeframework process should be up and running in the device.
 </pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>

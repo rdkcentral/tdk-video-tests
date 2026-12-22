@@ -34,8 +34,8 @@
   <remarks/>
   <skip>false</skip>
   <box_types>
-    <box_type>RPI-Client</box_type>
-    <box_type>Video_Accelerator</box_type>
+    <box_type>RPI</box_type>
+    <box_type>IPSTB</box_type>
   </box_types>
   <rdk_versions>
     <rdk_version>RDK2.0</rdk_version>
@@ -45,7 +45,7 @@
     <test_objective>The Objective of the test is to calculate memory usage of the Lightning application by keeping the 
  web inspect port open for play and pause operations of mp4 video</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. As a prerequisite disable all other plugins and enable LightningApp.
 </pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>

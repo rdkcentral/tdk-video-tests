@@ -44,7 +44,7 @@ To validate that the application can be preloaded into the paused lifecycle stat
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 300 seconds
 

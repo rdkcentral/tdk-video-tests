@@ -48,7 +48,7 @@ To validate that the application download service rejects an invalid URL with a 
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 5 minutes
 

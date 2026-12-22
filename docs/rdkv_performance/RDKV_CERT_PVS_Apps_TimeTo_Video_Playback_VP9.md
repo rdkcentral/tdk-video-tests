@@ -54,7 +54,7 @@ To validate that the unified VP9 video player launches successfully and begins p
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : Video_Accelerator
+**Supported Models** : IPSTB
 
 **Estimated duration** : 5 mins
 

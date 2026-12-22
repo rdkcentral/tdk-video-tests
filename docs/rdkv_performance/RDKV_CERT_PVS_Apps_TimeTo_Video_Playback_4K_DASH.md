@@ -54,7 +54,7 @@ To validate that the unified 4K DASH HEVC video player launches successfully and
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : Video_Accelerator
+**Supported Models** : IPSTB
 
 **Estimated duration** : 5 mins
 

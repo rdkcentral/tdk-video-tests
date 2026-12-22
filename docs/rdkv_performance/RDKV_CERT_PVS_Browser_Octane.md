@@ -44,7 +44,7 @@ To validate the browser performance score obtained from the Octane JavaScript be
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 10 mins
 

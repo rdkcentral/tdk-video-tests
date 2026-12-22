@@ -44,7 +44,7 @@ To validate the responsiveness of web applications from the browser using the Sp
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 40 mins
 

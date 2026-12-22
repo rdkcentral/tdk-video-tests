@@ -33,15 +33,14 @@
   <remarks/>
   <skip>false</skip>
   <box_types>
-    <box_type>RPI-HYB</box_type>
-    <box_type>RPI-Client</box_type>
-    <box_type>Video_Accelerator</box_type>
+    <box_type>RPI</box_type>
+    <box_type>IPSTB</box_type>
   </box_types>
   <test_cases>
     <test_case_id>RDKV_STABILITY_50</test_case_id>
     <test_objective>The objective of this test is to launch and exit WebKit for 99 times. On 100th time load webkit and verify if the load URL is happening properly.</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. wpeframework should be up and running</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>
     <input_parameters>webkit_test_url:string</input_parameters>

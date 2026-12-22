@@ -51,7 +51,7 @@ To validate that the memory usage of the unified player application remains with
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 6 mins
 

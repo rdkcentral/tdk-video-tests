@@ -53,7 +53,7 @@ To validate that the unified direct Vorbis WebM player launches successfully and
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 5 mins
 

@@ -34,7 +34,7 @@ To validate that the CPU I/O wait time on the device does not exceed the accepta
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 10 mins
 

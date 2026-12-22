@@ -41,7 +41,7 @@
     <test_case_id>RDKV_PERFORMANCE_95</test_case_id>
     <test_objective>The objective of this test is to validate  the time to change system mode of the device.</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. wpeframework should be up and running</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>
     <input_parameters>thunder_port: string</input_parameters>

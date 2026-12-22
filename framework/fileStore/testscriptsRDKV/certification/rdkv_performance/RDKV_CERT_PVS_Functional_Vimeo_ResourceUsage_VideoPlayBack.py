@@ -57,7 +57,7 @@
     <test_case_id>RDKV_PERFORMANCE_131</test_case_id>
     <test_objective>The objective of this script is to calculate the resource usage during video playback in Vimeo app.</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI, Accelerator</test_setup>
+    <test_setup>RPI, IPSTB</test_setup>
     <pre_requisite>None</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>
     <input_parameters>None</input_parameters>

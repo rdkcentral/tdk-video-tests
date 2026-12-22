@@ -44,7 +44,7 @@ To validate AppManager launch application lifecycle state transitions by registe
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 30 mins
 

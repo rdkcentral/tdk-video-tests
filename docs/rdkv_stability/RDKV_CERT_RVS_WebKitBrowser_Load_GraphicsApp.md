@@ -45,7 +45,7 @@ To validate device stability and resource usage while loading and running a grap
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 370 mins
 
