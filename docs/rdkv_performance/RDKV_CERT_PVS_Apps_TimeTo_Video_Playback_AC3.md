@@ -53,7 +53,7 @@ To validate that the unified AC3 media player launches successfully and begins p
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 5 mins
 

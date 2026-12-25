@@ -33,15 +33,14 @@
   <remarks/>
   <skip>false</skip>
   <box_types>
-    <box_type>RPI-HYB</box_type>
-    <box_type>RPI-Client</box_type>
-    <box_type>Video_Accelerator</box_type>
+    <box_type>RPI</box_type>
+    <box_type>IPSTB</box_type>
   </box_types>
   <test_cases>
     <test_case_id>RDKV_PERFORMANCE_65</test_case_id>
     <test_objective>The objective of this test is to validate the time taken to scan Bluetooth devices.</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. Bluetooth emulator should be available
 2. wpeframework should be up and running
 3. Time in DUT and TM should be in sync</pre_requisite>

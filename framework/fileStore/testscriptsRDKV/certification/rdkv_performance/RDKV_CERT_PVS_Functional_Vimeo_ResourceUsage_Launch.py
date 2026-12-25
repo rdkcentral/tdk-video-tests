@@ -41,7 +41,7 @@
     <test_case_id>RDKV_PERFORMANCE_128</test_case_id>
     <test_objective>The objective of this test is to get the CPU load and Memory usage while launching vimeo</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI, Accelerator</test_setup>
+    <test_setup>RPI, IPSTB</test_setup>
     <pre_requisite>1. Wpeframework process should be up and running in the device.
 </pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>

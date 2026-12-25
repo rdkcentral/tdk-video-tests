@@ -40,7 +40,7 @@ To validate that the time taken for channel change in the channel change applica
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 10 mins
 

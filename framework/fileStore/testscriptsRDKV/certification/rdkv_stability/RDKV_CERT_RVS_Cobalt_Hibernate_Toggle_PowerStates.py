@@ -48,9 +48,9 @@
   <skip>false</skip>
   <!--  -->
   <box_types>
-    <box_type>RPI-Client</box_type>
+    <box_type>RPI</box_type>
     <!--  -->
-    <box_type>Video_Accelerator</box_type>
+    <box_type>IPSTB</box_type>
     <!--  -->
   </box_types>
   <rdk_versions>
@@ -61,7 +61,7 @@
     <test_case_id>RDKV_STABILITY_68</test_case_id>
     <test_objective>The objective of this test is to perform continuous toggling of power states as ON and Standby for given number of times when cobalt is present in Hibernate state and check whether cobalt state persisted over toggling of power states</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite> Wpeframework process should be up and running in the device.</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>
     <input_parameters>max_power_state_changes:int</input_parameters>

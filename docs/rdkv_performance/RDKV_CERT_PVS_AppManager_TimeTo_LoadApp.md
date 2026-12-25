@@ -40,7 +40,7 @@ To validate that the time taken to load an application via the AppManager — en
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 10 mins
 

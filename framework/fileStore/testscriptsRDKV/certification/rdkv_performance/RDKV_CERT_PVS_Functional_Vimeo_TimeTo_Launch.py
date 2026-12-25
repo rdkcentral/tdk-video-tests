@@ -41,7 +41,7 @@
     <test_case_id>RDKV_PERFORMANCE_127</test_case_id>
     <test_objective>This script is to get the time taken to launch the lightning application with webkit</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI, Accelerator</test_setup>
+    <test_setup>RPI, IPSTB</test_setup>
     <pre_requisite>1. Wpeframework process should be up and running in the device.
 2. Test Manager time should be in sync with UTC time.
 </pre_requisite>

@@ -48,7 +48,7 @@ To validate the RDKWindowManager application switching functionality by installi
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 250 minutes
 

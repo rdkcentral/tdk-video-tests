@@ -33,9 +33,8 @@
   <remarks/>
   <skip>false</skip>
   <box_types>
-    <box_type>RPI-HYB</box_type>
-    <box_type>RPI-Client</box_type>
-    <box_type>Video_Accelerator</box_type>
+    <box_type>RPI</box_type>
+    <box_type>IPSTB</box_type>
   </box_types>
   <rdk_versions>
     <rdk_version>RDK2.0</rdk_version>
@@ -44,7 +43,7 @@
     <test_case_id>RDKV_PERFORMANCE_91</test_case_id>
     <test_objective>The objective of this test is to play a video in Cobalt, destroy the plugin and validate the video playback again after launching the plugin again</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. wpeframework should be running</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>
     <input_parameters>cobalt_test_url:string</input_parameters>

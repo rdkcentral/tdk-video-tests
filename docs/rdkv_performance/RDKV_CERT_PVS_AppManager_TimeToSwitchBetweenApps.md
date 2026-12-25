@@ -42,7 +42,7 @@ To validate that the time taken to switch between two running applications via t
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 10 mins
 

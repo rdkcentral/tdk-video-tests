@@ -262,7 +262,7 @@ To validate that the Firebolt APIs and events on the device conform to the Fireb
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 5 mins
 

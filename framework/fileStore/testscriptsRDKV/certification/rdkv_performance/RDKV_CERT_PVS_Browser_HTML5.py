@@ -42,7 +42,7 @@
     <test_case_id>RDKV_PERFORMANCE_05</test_case_id>
     <test_objective>To get the browser score using HTML5 test</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI, Accelerator</test_setup>
+    <test_setup>RPI, IPSTB</test_setup>
     <pre_requisite>1. Wpeframework process should be up and running in the device.
 </pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>

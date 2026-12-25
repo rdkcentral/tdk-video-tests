@@ -48,11 +48,10 @@
   <skip>false</skip>
   <!--  -->
   <box_types>
-    <box_type>RPI-Client</box_type>
+    <box_type>RPI</box_type>
     <!--  -->
-    <box_type>RPI-HYB</box_type>
     <!--  -->
-    <box_type>Video_Accelerator</box_type>
+    <box_type>IPSTB</box_type>
     <!--  -->
   </box_types>
   <rdk_versions>
@@ -63,7 +62,7 @@
     <test_case_id>RDKV_STABILITY_48</test_case_id>
     <test_objective>The objective of this test is to do pair and unpair Bluetooth emulator for a minimum of 1000 times.</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. Bluetooth emulator should be available
 2. wpeframework should be up and running in the DUT.</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>

@@ -54,7 +54,7 @@ To validate that the unified HLS H.264 video player launches successfully and be
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 5 mins
 

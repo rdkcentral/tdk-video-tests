@@ -48,7 +48,7 @@ To validate successive playback of an AV1 video stream in the HTML video applica
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : Video_Accelerator
+**Supported Models** : IPSTB
 
 **Estimated duration** : 15 min
 

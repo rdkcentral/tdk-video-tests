@@ -48,7 +48,7 @@ To validate successive playback of an MP4 video stream in the HTML video applica
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 15 min
 

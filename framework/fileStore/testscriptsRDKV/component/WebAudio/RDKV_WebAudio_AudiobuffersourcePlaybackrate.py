@@ -33,8 +33,8 @@
   <remarks/>
   <skip>false</skip>
   <box_types>
-    <box_type>RPI-Client</box_type>
-    <box_type>Video_Accelerator</box_type>
+    <box_type>RPI</box_type>
+    <box_type>IPSTB</box_type>
   </box_types>
   <rdk_versions>
     <rdk_version>RDK2.0</rdk_version>
@@ -43,7 +43,7 @@
     <test_case_id>WebAudio_78</test_case_id>
     <test_objective>To confirm that playback rate changes preserve signal quality, maintain expected timing, and ensure buffer synthesis and verification execute without errors.</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI, Video Accelerators</test_setup>
+    <test_setup>RPI, IPSTB</test_setup>
     <pre_requisite>The device must be online with wpeframework service running.
 All the variables in WebAudioVariables.py must be filled.</pre_requisite>
     <api_or_interface_used>WebAudio</api_or_interface_used>

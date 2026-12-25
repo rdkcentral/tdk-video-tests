@@ -54,7 +54,7 @@ To validate that the unified Vorbis video player launches successfully and begin
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : Video_Accelerator
+**Supported Models** : IPSTB
 
 **Estimated duration** : 5 mins
 

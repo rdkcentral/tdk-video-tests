@@ -44,7 +44,7 @@ To validate that a large application download can be paused while in progress, r
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 5 minutes
 

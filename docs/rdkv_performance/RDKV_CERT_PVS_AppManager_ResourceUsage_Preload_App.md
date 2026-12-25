@@ -42,7 +42,7 @@ To validate that an installed application can be preloaded through AppManager an
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 5 minutes
 

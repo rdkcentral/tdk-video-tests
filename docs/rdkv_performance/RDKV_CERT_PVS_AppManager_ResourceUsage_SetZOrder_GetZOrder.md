@@ -47,7 +47,7 @@ To validate that the z-order of an active application can be set through RDKWind
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 5 minutes
 

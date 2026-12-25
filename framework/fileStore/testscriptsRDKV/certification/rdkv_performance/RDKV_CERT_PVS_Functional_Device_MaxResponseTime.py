@@ -48,13 +48,11 @@
   <skip>false</skip>
   <!--  -->
   <box_types>
-    <box_type>RPI-HYB</box_type>
     <!--  -->
-    <box_type>RPI-Client</box_type>
+    <box_type>RPI</box_type>
     <!--  -->
-    <box_type>RDKTV</box_type>
     <!--  -->
-    <box_type>Video_Accelerator</box_type>
+    <box_type>IPSTB</box_type>
     <!--  -->
   </box_types>
   <rdk_versions>
@@ -65,7 +63,7 @@
     <test_case_id>RDKV_PERFORMANCE_145</test_case_id>
     <test_objective>The objective of this script is to calculate the max response time it takes to get details from the device.</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI, Video Accelerator</test_setup>
+    <test_setup>RPI, IPSTB</test_setup>
     <pre_requisite>None</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>
     <input_parameters>None</input_parameters>

@@ -58,7 +58,7 @@
     <test_case_id>RDKV_PERFORMANCE_122</test_case_id>
     <test_objective>The objective of this test is to validate the average fps value obtained from the browser performance using Smashcat</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI, Accelerator</test_setup>
+    <test_setup>RPI, IPSTB</test_setup>
     <pre_requisite>1. Wpeframework process should be up and running in the device</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>
     <input_parameters>1. Threshold value of smashcat score
