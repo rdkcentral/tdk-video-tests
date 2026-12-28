@@ -44,7 +44,7 @@ To validate that the DownloadManager correctly downloads an application bundle, 
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 150 minutes
 

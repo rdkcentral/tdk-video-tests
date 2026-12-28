@@ -43,7 +43,7 @@ To validate the full AppManager application lifecycle management by repeatedly p
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 30 mins
 

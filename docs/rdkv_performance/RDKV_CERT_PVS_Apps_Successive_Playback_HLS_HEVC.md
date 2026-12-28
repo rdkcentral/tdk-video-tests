@@ -48,7 +48,7 @@ To validate successive playback of a 4K HLS HEVC video stream in the HTML HLS vi
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : Video_Accelerator
+**Supported Models** : IPSTB
 
 **Estimated duration** : 15 min
 

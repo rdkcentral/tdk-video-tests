@@ -50,7 +50,7 @@ To validate that the AppManager correctly emits exactly one onAppInstalled event
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 150 minutes
 

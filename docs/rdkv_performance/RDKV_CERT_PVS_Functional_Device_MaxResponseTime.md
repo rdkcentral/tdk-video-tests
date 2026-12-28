@@ -33,7 +33,7 @@ To validate that the maximum API response time for a configured WPEFramework met
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 10 mins
 

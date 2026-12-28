@@ -48,11 +48,10 @@
   <skip>false</skip>
   <!--  -->
   <box_types>
-    <box_type>RPI-Client</box_type>
+    <box_type>RPI</box_type>
     <!--  -->
-    <box_type>RPI-HYB</box_type>
     <!--  -->
-    <box_type>Video_Accelerator</box_type>
+    <box_type>IPSTB</box_type>
     <!--  -->
   </box_types>
   <rdk_versions>
@@ -63,7 +62,7 @@
     <test_case_id>RDKV_PERFORMANCE_143</test_case_id>
     <test_objective>The objective of this test is to validate the resource usage after loading InvalidURL in Lightning App and check whether Lightning App is stable, and no crash is observed.</test_objective>
     <test_type>Negative</test_type>
-    <test_setup>RPI,Video_Accelarator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. wpeframework should be up and running</pre_requisite>
     <api_or_interface_used>none</api_or_interface_used>
     <input_parameters>lightning_page_url: string</input_parameters>

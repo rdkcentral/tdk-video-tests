@@ -53,7 +53,7 @@ To validate that the unified HDR HEVC MP4 video player launches successfully and
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : Video_Accelerator
+**Supported Models** : IPSTB
 
 **Estimated duration** : 5 mins
 

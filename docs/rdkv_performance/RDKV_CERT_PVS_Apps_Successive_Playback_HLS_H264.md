@@ -48,7 +48,7 @@ To validate successive playback of an HLS H.264 video stream in the HTML HLS vid
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 15 min
 

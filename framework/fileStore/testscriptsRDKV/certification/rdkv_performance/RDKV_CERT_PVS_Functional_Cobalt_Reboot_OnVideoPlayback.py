@@ -33,9 +33,8 @@
   <remarks/>
   <skip>false</skip>
   <box_types>
-    <box_type>RPI-HYB</box_type>
-    <box_type>RPI-Client</box_type>
-    <box_type>Video_Accelerator</box_type>
+    <box_type>RPI</box_type>
+    <box_type>IPSTB</box_type>
   </box_types>
   <rdk_versions>
     <rdk_version>RDK2.0</rdk_version>
@@ -44,7 +43,7 @@
     <test_case_id>RDKV_PERFORMANCE_70</test_case_id>
     <test_objective>The objective of this test is to launch Cobalt and start playback. During playback reboot device. Once the device is online verify by launching the cobalt again and starting video playback</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. wpeframework should be up and running</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>
     <input_parameters>cobalt_test_url:string</input_parameters>

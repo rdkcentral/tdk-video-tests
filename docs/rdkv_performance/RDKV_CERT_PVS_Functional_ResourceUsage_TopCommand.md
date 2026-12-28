@@ -35,7 +35,7 @@ To validate that no individual process on the device exceeds 90% CPU utilization
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 5 mins
 

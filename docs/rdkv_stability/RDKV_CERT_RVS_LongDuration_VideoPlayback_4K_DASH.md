@@ -45,7 +45,7 @@ To validate device stability and resource usage during long-duration 4K DASH vid
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 630 mins
 

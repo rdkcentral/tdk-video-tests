@@ -39,7 +39,7 @@ To validate that the time taken for a cold boot of the device — measured from 
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 360 mins
 

@@ -33,9 +33,8 @@
   <remarks/>
   <skip>false</skip>
   <box_types>
-    <box_type>RPI-Client</box_type>
-    <box_type>RPI-HYB</box_type>
-    <box_type>Video_Accelerator</box_type>
+    <box_type>RPI</box_type>
+    <box_type>IPSTB</box_type>
   </box_types>
   <rdk_versions>
     <rdk_version>RDK2.0</rdk_version>
@@ -44,7 +43,7 @@
     <test_case_id>RDKV_PERFORMANCE_103</test_case_id>
     <test_objective>The objective of this test is to get the time taken for the DUT to change power state to STANDBY from ON.</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. Time in Test Manager should be in sync with UTC time
 2. wpeframework should be running in DUT.</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>
