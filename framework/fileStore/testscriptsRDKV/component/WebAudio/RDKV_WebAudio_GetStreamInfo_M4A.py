@@ -119,7 +119,6 @@ if expectedResult in result.upper():
 
                     #Remove timestamp and other unnecessary string from the logs
                     webinspect_logs = re.sub(r'\d+:\d+ [A-Za-z]+ \d+ \d+:\d+:\d+\.\d+ ', '', webinspect_logs)
-                    webinspect_logs = webinspect_logs.split("TDK_LOGS: GetStreamInfoTest : ")[-1].strip()
 
                     success_logs=["Codec Information","Number of Channels", "Sample Rate", "Duration"]
                     stream_info= stream_info.split(",")
