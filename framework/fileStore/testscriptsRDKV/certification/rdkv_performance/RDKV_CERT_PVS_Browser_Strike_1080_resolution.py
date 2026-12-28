@@ -48,11 +48,10 @@
   <skip>false</skip>
   <!--  -->
   <box_types>
-    <box_type>RPI-Client</box_type>
+    <box_type>RPI</box_type>
     <!--  -->
-    <box_type>RPI-HYB</box_type>
     <!--  -->
-    <box_type>Video_Accelerator</box_type>
+    <box_type>IPSTB</box_type>
     <!--  -->
   </box_types>
   <rdk_versions>
@@ -63,7 +62,7 @@
     <test_case_id>RDKV_PERFORMANCE_100</test_case_id>
     <test_objective>The objective of this test is to validate the browser score using strike tool for 1080p resolution</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>wpeframework should be up and running</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>
     <input_parameters>strike_tool_url:string

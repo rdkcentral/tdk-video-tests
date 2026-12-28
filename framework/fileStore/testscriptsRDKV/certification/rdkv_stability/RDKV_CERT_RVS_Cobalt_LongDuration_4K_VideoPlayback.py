@@ -48,7 +48,7 @@
   <skip>false</skip>
   <!--  -->
   <box_types>
-    <box_type>Video_Accelerator</box_type>
+    <box_type>IPSTB</box_type>
     <!--  -->
   </box_types>
   <rdk_versions>
@@ -59,7 +59,7 @@
     <test_case_id>RDKV_STABILITY_66</test_case_id>
     <test_objective>The objective of this test is to do the stability testing by playing a 4K video from Cobalt for a given amount of time and get the cpu load in every 5 mins.</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>Accelerator</test_setup>
+    <test_setup>IPSTB</test_setup>
     <pre_requisite>1. Wpeframework process should be up and running in the device.</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>
     <input_parameters>1. Time upto which the video should play.

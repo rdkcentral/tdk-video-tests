@@ -49,7 +49,7 @@ To validate that the AppManager correctly tracks and reports the lifecycle state
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 250 minutes
 

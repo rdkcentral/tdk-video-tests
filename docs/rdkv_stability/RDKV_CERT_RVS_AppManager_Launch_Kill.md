@@ -44,7 +44,7 @@ To validate the stability of the AppManager launch and kill workflow by repeated
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 30 mins
 

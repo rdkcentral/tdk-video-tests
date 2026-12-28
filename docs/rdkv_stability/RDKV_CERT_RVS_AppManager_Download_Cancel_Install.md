@@ -48,7 +48,7 @@ To validate that an in-progress application download can be cancelled with the c
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 300 seconds
 

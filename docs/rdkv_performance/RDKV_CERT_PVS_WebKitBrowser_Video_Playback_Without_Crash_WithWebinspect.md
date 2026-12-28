@@ -51,7 +51,7 @@ To validate that the unified player application performs MP4 video play and paus
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 2 mins
 

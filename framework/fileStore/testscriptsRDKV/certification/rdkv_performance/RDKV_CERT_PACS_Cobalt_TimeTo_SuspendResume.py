@@ -42,7 +42,7 @@
     <test_case_id>RDKV_PERFORMANCE_22</test_case_id>
     <test_objective>The script is to find the time taken to suspend and resume Cobalt</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. Wpeframework process should be up and running in the device.
 2. The time in Test Manager should be in sync with UTC </pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>

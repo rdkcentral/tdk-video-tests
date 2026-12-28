@@ -43,7 +43,7 @@ To validate that the configured application can be launched, have its applicatio
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 300 seconds
 

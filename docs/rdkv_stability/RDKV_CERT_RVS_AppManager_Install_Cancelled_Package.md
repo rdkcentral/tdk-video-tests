@@ -42,7 +42,7 @@ To validate that a cancelled in-progress application download reports the matchi
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 300 seconds
 

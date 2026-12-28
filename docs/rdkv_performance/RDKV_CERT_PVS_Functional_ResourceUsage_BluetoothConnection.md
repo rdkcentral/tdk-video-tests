@@ -42,7 +42,7 @@ To validate that the system CPU load and memory usage remain within acceptable l
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 5 mins
 

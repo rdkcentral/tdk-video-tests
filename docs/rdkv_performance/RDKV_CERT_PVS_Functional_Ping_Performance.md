@@ -36,7 +36,7 @@ To validate the network connectivity and ping performance of the device under te
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 5 mins
 

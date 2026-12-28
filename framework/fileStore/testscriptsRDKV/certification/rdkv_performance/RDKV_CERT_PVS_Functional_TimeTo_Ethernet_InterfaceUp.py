@@ -41,7 +41,7 @@
     <test_case_id>RDKV_PERFORMANCE_07</test_case_id>
     <test_objective>The objective of the test is to find the time to get the eth0/wlan0 interface IP after reboot.</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RPI,Accelerator</test_setup>
+    <test_setup>RPI,IPSTB</test_setup>
     <pre_requisite>1. Wpeframework process should be up and running in the device.
 2. Test Manager time should be in sync with UTC
 </pre_requisite>

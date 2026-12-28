@@ -33,7 +33,7 @@ To validate that there are no zombie processes running on the device under test,
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 4 mins
 

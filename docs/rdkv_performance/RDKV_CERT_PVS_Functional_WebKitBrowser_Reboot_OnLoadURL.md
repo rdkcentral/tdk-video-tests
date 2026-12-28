@@ -37,7 +37,7 @@ To validate that an application can successfully load a URL before and after a d
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 8 mins
 

@@ -46,7 +46,7 @@ To validate the launch, kill, relaunch, and terminate lifecycle of two distinct 
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 300 seconds
 

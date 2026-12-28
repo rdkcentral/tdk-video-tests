@@ -48,7 +48,7 @@ To validate that the AppManager correctly transitions an application through all
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 250 minutes
 

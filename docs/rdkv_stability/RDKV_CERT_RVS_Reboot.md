@@ -46,7 +46,7 @@ To validate device stability by rebooting the device a configured number of time
 <a name="head.Attributes"></a>
 ## Test Attributes
 
-**Supported Models** : RPI-Client, Video_Accelerator
+**Supported Models** : RPI, IPSTB
 
 **Estimated duration** : 4000 mins
 
