@@ -28,10 +28,10 @@ log_check_method="deviceLogs"
 
 app_bundle_name=""
 #Give Stream details in the order codec/No.ofChannels/SampleRate/Duration
-mp3_stream_info="mpeg,2,44100,540.7"
-m4a_stream_info="mp4,2,44100,540.6"
-dts_stream_info="dts,2,44100,540.6"
-wav_stream_info="wav,2,44100,540.6"
+mp3_stream_info="mpeg,2,44100,180.0"
+m4a_stream_info="mp4,2,44100,180.0"
+dts_stream_info="dts,2,44100,180.0"
+wav_stream_info="wav,2,44100,180.0"
 
 #Update the details of SpeechSynthesisSelectedVoiceTest
 #The index of the voice to be selected for Speech Sythesis.
