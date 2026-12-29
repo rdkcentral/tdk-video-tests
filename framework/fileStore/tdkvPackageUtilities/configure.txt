@@ -32,12 +32,6 @@ SRC_PLATFORM_BROADCOM=https://code.rdkcentral.com/r/collaboration/soc/broadcom/r
 #OSS reference version used to fetch the vkmark recipe (vkmark_git.bb) and its patches from meta-rdk-oss-reference
 OSS_VERSION=4.14.1
 
-##########################################################################
-# FIREBOLT versions
-##########################################################################
-FIREBOLT_CPP_CLIENT="v0.7.0"
-FIREBOLT_CPP_TRANSPORT="v1.1.12"
-
 ##############################################################################################
 # VULKAN VERSION is based of vulkaninfo output
 ##############################################################################################
