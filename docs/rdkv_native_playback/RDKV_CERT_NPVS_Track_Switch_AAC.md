@@ -38,7 +38,7 @@ Test to verify if dynamic audio track switching is possible while maintaining vi
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

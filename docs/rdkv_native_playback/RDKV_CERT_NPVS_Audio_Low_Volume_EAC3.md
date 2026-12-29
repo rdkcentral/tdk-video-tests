@@ -40,7 +40,7 @@ Test to verify if EAC3 (Enhanced AC-3) audio stream playback at low volume (50% 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

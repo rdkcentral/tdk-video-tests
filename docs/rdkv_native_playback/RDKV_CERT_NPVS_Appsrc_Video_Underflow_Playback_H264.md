@@ -39,7 +39,7 @@ Test to verify if buffer underflow signal is obtained upon audio/video underrun 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

@@ -39,7 +39,7 @@ Test to verify if dynamic audio track switching is possible during pause/resume 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

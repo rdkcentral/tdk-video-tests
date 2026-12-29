@@ -38,7 +38,7 @@ Validate 10-bit color depth rendering with H.265 stream. Query video decoder har
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

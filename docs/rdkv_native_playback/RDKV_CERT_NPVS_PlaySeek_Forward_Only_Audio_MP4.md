@@ -38,7 +38,7 @@ Test to verify forward seek operation on AAC MP4 audio stream to seek to specifi
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

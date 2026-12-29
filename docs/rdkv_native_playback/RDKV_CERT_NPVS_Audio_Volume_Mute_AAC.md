@@ -36,7 +36,7 @@ Test to verify if audio stream playback volume can be muted (set to 0.0) on AAC 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

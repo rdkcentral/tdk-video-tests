@@ -38,7 +38,7 @@ Validate pipeline initialization, resource cleanup, and reinitilization capabili
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

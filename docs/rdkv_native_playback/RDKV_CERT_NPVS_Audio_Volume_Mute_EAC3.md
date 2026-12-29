@@ -36,7 +36,7 @@ Test to verify if audio stream playback volume can be muted (set to 0.0) on EAC3
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

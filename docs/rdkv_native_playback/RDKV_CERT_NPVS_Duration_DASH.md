@@ -38,7 +38,7 @@ Query and validate H.264/AAC DASH stream duration using with parameter on playbi
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 5 mins
 

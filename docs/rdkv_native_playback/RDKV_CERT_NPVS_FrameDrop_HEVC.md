@@ -1,4 +1,4 @@
-﻿## TestCase ID
+## TestCase ID
 RDKV_NATIVE_PLAYBACK_336
 
 ## TestCase Name
@@ -19,7 +19,7 @@ Test validates frame rendering performance and frame drop metrics during HEVC vi
 |----|-----------|------------------|-----------------|  
 | 1 | TDK Package Installation | TDK_Package must be installed on the Device Under Test (DUT) with `tdk_mediapipelinetests` binary and all dependent GStreamer libraries | Verify TDK_Package is installed, binary is executable, and all libraries are available |
 | 2 | Stream Provisioning and Configuration | HEVC video stream must be accessible via local file system (`filesrc` element) or HTTPS (`souphttpsrc` element);<br>stream file path: `TDK_Asset_Sunrise_HEVC_30fps_30sec_v2.mp4` Stream URL must be configured in `MediaValidationVariables.py` as `video_src_url_mp4_frameDrop_hevc = test_streams_base_path + "TDK_Asset_Sunrise_HEVC_30fps_30sec_v2.mp4"` | Verify stream file is accessible and has 30fps frame rate with 30-second duration Verify stream URL resolves to valid HEVC MP4 file location |
-| 3 | Frame Drop Test Configuration |  `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured with timeout value (minimum 32 seconds for 30-second stream) in Video_Accelerator.config or RPI-Client.config | Verify timeout is set to 32 seconds |
+| 3 | Frame Drop Test Configuration |  `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured with timeout value (minimum 32 seconds for 30-second stream) in IPSTB.config or RPI.config | Verify timeout is set to 32 seconds |
 | 4 | Platform-Specific Environment Variables | Platform-specific environment variables (`WAYLAND_DISPLAY`, `XDG_RUNTIME_DIR`, `LD_PRELOAD` with vendor libraries, `GST_PLUGIN_PATH`) must be defined in `/opt/TDK/TDK.env` | Verify `/opt/TDK/TDK.env` exists and contains all required environment variables for GStreamer 1.16+ HEVC codec support |
 
 ## Test Steps
@@ -37,7 +37,7 @@ Test validates frame rendering performance and frame drop metrics during HEVC vi
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

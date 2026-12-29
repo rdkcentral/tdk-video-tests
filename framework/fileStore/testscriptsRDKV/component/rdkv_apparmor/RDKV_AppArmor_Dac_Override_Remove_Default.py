@@ -48,9 +48,7 @@
   <skip>false</skip>
   <!--  -->
   <box_types>
-    <box_type>Video_Accelerator</box_type>
-    <!--  -->
-    <box_type>RDKTV</box_type>
+    <box_type>IPSTB</box_type>
     <!--  -->
   </box_types>
   <rdk_versions>
@@ -61,7 +59,7 @@
     <test_case_id>RDKV_APPARMOR_16</test_case_id>
     <test_objective> To check Dac_Override removed in default profile</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>RDK TV,Video Accelerator</test_setup>
+    <test_setup>IPSTB</test_setup>
     <pre_requisite>1. Latest image on DUT
 2. Apparmor should be enabled</pre_requisite>
     <api_or_interface_used>None</api_or_interface_used>

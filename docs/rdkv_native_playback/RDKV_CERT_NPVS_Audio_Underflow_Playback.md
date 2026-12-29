@@ -40,7 +40,7 @@ Test to verify audio stream underflow signal detection and playback recovery cap
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

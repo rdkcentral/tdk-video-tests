@@ -37,7 +37,7 @@ Validate pause and forward seek operation on H264 encoded DASH video streams usi
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

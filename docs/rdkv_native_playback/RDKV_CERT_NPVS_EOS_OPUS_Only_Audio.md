@@ -37,7 +37,7 @@ Validate OPUS audio-only stream (15-second duration) playback to completion and 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

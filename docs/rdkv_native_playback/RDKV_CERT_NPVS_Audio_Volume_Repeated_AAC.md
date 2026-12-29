@@ -36,7 +36,7 @@ Repeated test to verify audio volume control stability and synchronization by ra
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

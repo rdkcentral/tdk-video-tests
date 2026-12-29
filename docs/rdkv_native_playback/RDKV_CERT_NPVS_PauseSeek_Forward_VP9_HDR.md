@@ -37,7 +37,7 @@ Validate pause and forward seek operation on VP9 HDR encoded WebM video streams 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

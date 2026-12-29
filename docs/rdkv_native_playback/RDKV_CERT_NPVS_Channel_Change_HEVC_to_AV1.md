@@ -42,7 +42,7 @@ Validate seamless video codec switching capability via playbin pipeline. Execute
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 5 mins
 

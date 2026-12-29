@@ -38,7 +38,7 @@ Test to verify forward seek operation on OPUS WebM audio/x-opus stream to seek t
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

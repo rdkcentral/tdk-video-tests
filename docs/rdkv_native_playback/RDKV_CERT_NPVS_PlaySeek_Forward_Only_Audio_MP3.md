@@ -38,7 +38,7 @@ Test to verify forward seek operation on MP3 audio/mpeg stream to seek to specif
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 
