@@ -40,7 +40,7 @@ Validate play-pause-resume state transitions during MP4 AAC 96kHz playback with 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

@@ -40,7 +40,7 @@ Validate play-pause-resume state transitions during WebM VP9 OPUS 4K playback wi
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

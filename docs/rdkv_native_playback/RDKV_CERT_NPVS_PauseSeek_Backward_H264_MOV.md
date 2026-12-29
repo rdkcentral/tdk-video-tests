@@ -1,4 +1,4 @@
-﻿## TestCase ID
+## TestCase ID
 RDKV_NATIVE_PLAYBACK_370
 
 ## TestCase Name
@@ -37,7 +37,7 @@ Validate pause and backward seek operation on H264 encoded MOV container video s
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 4 mins
 

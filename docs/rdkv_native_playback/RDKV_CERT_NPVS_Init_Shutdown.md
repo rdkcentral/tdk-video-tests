@@ -38,7 +38,7 @@ Validate the GStreamer pipeline lifecycle management including proper initializa
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

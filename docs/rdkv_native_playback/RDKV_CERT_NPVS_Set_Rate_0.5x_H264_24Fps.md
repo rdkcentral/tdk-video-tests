@@ -19,7 +19,7 @@ Test to verify playback rate control at 0.5x speed function with H.264 24fps str
 |----|-----------|------------------|-----------------|  
 | 1 | TDK Package Installation | TDK_Package must be installed on the Device Under Test (DUT) with `tdk_mediapipelinetests` binary and all dependent libraries | Verify TDK_Package is installed, binary is executable, and all libraries are available |
 | 2 | Stream Provisioning and Configuration |  H.264 encoded MP4 stream must be accessible via local file system (`filesrc`))<br>or HTTPS (`souphttpsrc`). Stream file path configured as `test_streams_base_path + "TDK_Asset_Sunrise_24fps.mp4"` in MediaValidationVariables.py (24fps H.264 baseline stream for rate control validation))<br>Stream variable `video_src_url_mp4_24fps` configured in `MediaValidationVariables.py` with path: `TDK_Asset_Sunrise_24fps.mp4` (stream must have H.264 codec at 24fps framerate)  | Verify H.264 MP4 stream file is accessible, readable, and contains minimum 60 seconds of content for rate testing Verify `video_src_url_mp4_24fps` resolves to valid, accessible H.264 MP4 file location with 24fps encoding |
-| 3 | Playback Timeout Configuration | `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured with required timeout value (default: 10 seconds) in Video_Accelerator.config or RPI-Client.config | Verify timeout is set to required value in configuration file |
+| 3 | Playback Timeout Configuration | `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured with required timeout value (default: 10 seconds) in IPSTB.config or RPI.config | Verify timeout is set to required value in configuration file |
 | 4 | Platform-Specific Environment Variables | Platform-specific environment variables (`WAYLAND_DISPLAY`, `XDG_RUNTIME_DIR`, `LD_PRELOAD` with vendor libraries, `GST_PLUGIN_PATH`) must be defined in `/opt/TDK/TDK.env` | Verify `/opt/TDK/TDK.env` exists and contains all required environment variables |
 
 ## Test Steps
@@ -38,7 +38,7 @@ Test to verify playback rate control at 0.5x speed function with H.264 24fps str
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

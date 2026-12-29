@@ -1,4 +1,4 @@
-﻿## TestCase ID
+## TestCase ID
 RDKV_NATIVE_PLAYBACK_158
 
 ## TestCase Name
@@ -37,7 +37,7 @@ Validate pause and backward seek operation on AV1 encoded video streams using pl
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

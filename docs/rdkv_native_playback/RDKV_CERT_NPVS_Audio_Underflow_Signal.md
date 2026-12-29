@@ -36,7 +36,7 @@ Test to verify audio stream underflow signal detection capability on audio decod
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

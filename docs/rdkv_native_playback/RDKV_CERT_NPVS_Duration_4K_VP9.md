@@ -38,7 +38,7 @@ Validate stream duration retrieval and accuracy for 4K VP9 video content duratio
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 5 mins
 

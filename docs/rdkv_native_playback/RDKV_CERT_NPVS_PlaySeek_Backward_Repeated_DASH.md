@@ -34,7 +34,7 @@ Test to verify backward seek operations on H.264 DASH stream repeated in repeate
 | 8 | Monitor GStreamer Bus for Errors | Monitor GStreamer message bus via `gst_bus_pop_filtered()` for `GST_MESSAGE_ERROR`, `GST_MESSAGE_WARNING`, or `GST_MESSAGE_EOS` messages during and after seek operations;<br>Continue playback for full duration per timeout configuration; Log any error messages for analysis | Verify no errors detected on GStreamer bus during seek operation, playback continues normally after seek to completion |
 | 9 | Monitor Playback Completion and Release Resources | If EOS received, verify test framework detects end-of-stream;<br>Call `terminatePipeline(playbin)` to set state to `GST_STATE_NULL` via `gst_element_set_state()` and release all GStreamer objects (playbin, demuxer, westerossink, audioSink);<br>Verify test output contains "Failures: 0" and "Errors: 0" or "failed: 0" confirming seek test passed | Verify clean pipeline shutdown reaching `GST_STATE_NULL`, all resources properly released, test output shows successful completion with 0 failures for backward seek operation (repeated 3+ times per seek step) |## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

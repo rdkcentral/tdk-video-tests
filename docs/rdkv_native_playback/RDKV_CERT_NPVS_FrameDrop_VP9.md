@@ -1,4 +1,4 @@
-﻿## TestCase ID
+## TestCase ID
 RDKV_NATIVE_PLAYBACK_338
 
 ## TestCase Name
@@ -19,7 +19,7 @@ Test validates frame rendering performance and frame drop metrics during VP9 vid
 |----|-----------|------------------|-----------------|  
 | 1 | TDK Package Installation | TDK_Package must be installed on the Device Under Test (DUT) with `tdk_mediapipelinetests` binary and all dependent GStreamer libraries | Verify TDK_Package is installed, binary is executable, and all libraries are available |
 | 2 | Stream Provisioning and Configuration | VP9 video stream must be accessible via local file system (`filesrc` element) or HTTPS (`souphttpsrc` element);<br>stream file path: `TDK_Asset_Sunrise_VP9_30fps_30sec.webm` Stream URL must be configured in `MediaValidationVariables.py` as `video_src_url_mp4_frameDrop_vp9 = test_streams_base_path + "TDK_Asset_Sunrise_VP9_30fps_30sec.webm"` | Verify stream file is accessible and has 30fps frame rate with 30-second duration Verify stream URL resolves to valid VP9 WebM file location |
-| 3 | Frame Drop Test Configuration |  `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured with timeout value (minimum 32 seconds for 30-second stream) in Video_Accelerator.config or RPI-Client.config | Verify timeout is set to 32 seconds |
+| 3 | Frame Drop Test Configuration |  `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured with timeout value (minimum 32 seconds for 30-second stream) in IPSTB.config or RPI.config | Verify timeout is set to 32 seconds |
 | 4 | Platform-Specific Environment Variables | Platform-specific environment variables (`WAYLAND_DISPLAY`, `XDG_RUNTIME_DIR`, `LD_PRELOAD` with vendor libraries, `GST_PLUGIN_PATH`) must be defined in `/opt/TDK/TDK.env` | Verify `/opt/TDK/TDK.env` exists and contains all required environment variables for GStreamer 1.16+ VP9 codec support |
 
 ## Test Steps
@@ -37,7 +37,7 @@ Test validates frame rendering performance and frame drop metrics during VP9 vid
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

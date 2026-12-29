@@ -37,7 +37,7 @@ Validate fast-forward playback at 2.0x rate on supported stream. Verify playback
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

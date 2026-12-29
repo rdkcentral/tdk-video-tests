@@ -38,7 +38,7 @@ Test to verify if dynamic audio codec switching (OPUS to Vorbis) is possible whi
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

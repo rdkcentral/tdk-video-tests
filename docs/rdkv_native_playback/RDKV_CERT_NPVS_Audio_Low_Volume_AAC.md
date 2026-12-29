@@ -40,7 +40,7 @@ Test to verify if AAC audio stream playback at low volume (50% amplitude) is pos
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

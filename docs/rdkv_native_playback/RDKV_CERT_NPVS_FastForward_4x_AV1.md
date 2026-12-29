@@ -37,7 +37,7 @@ Validate fast-forward playback at 4.0x rate on supported stream. Verify playback
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

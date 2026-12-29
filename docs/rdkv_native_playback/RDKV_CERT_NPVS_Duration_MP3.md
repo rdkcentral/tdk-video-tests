@@ -38,7 +38,7 @@ Validate MP3 audio stream playback and audio pad query. Validate stream stream d
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 5 mins
 

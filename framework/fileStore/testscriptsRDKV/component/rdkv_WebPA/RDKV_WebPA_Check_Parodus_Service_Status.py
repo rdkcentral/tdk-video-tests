@@ -48,9 +48,9 @@
   <skip>false</skip>
   <!--  -->
   <box_types>
-    <box_type>RPI-Client</box_type>
+    <box_type>RPI</box_type>
     <!--  -->
-    <box_type>Video_Accelerator</box_type>
+    <box_type>IPSTB</box_type>
     <!--  -->
   </box_types>
   <rdk_versions>
@@ -61,7 +61,7 @@
     <test_case_id>rdkvWebPA_10</test_case_id>
     <test_objective>To verify whether the Parodus Service is currently running</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>Video Accelerator, RPI</test_setup>
+    <test_setup>IPSTB, RPI</test_setup>
     <pre_requisite></pre_requisite>
     <api_or_interface_used></api_or_interface_used>
     <input_parameters></input_parameters>

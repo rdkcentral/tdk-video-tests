@@ -34,7 +34,7 @@ Test to verify stress-tested play-pause operations on H.264 DASH stream. The tes
 | 8 | Validate Frame Rendering Statistics Under Stress | Query `g_object_get(westerossink, "stats")` at 1-second intervals during all play-pause cycles to verify `rendered_frames` counter increments ONLY during PLAYING state and remains static during PAUSED state;<br>Verify `dropped_frames` < 1% of rendered_frames throughout all stress cycles; Monitor frame statistics correlate directly with state transitions | Verify frame statistics show rendered_frames increment during play and remain static during pause for all 3+ cycles; Verify dropped frame rate acceptable throughout stress test |
 | 9 | Monitor GStreamer Bus and Release Resources | Monitor GStreamer message bus via `gst_bus_pop_filtered()` for `GST_MESSAGE_ERROR`, `GST_MESSAGE_WARNING`, or `GST_MESSAGE_EOS` messages during all cycles;<br>Call `terminatePipeline(playbin)` to set state to `GST_STATE_NULL` via `gst_element_set_state()` and release all GStreamer objects (playbin, demuxer, westerossink, audioSink);<br>Verify test output contains "Failures: 0" and "Errors: 0" or "failed: 0" confirming all stress cycles passed | Verify no errors detected on GStreamer bus throughout all stress cycles; Verify clean pipeline shutdown reaching `GST_STATE_NULL`; Verify test output shows successful completion with 0 failures for 3+ play-pause stress cycles |## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

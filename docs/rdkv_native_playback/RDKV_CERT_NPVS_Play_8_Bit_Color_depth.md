@@ -38,7 +38,7 @@ Validate 8-bit color depth rendering with H.264 stream. Query video decoder hard
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

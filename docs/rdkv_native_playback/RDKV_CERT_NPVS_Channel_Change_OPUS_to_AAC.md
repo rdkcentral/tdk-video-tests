@@ -42,7 +42,7 @@ Validate seamless stream switching capability between different audio and video 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 5 mins
 
