@@ -42,7 +42,7 @@ Validate seamless container format switching capability via playbin pipeline. Ex
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 4 mins
 

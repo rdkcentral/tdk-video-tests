@@ -40,7 +40,7 @@ Validate play-pause-resume state transitions during MP4 H.264/AAC playback with 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

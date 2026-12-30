@@ -19,7 +19,7 @@ Validate H.264 video codec with AAC audio using HLS streaming. Initialize playbi
 |----|-----------|------------------|-----------------|  
 | 1 | TDK Package Installation | TDK_Package must be installed on the Device Under Test (DUT) with `tdk_mediapipelinetests` binary and all dependent libraries | Verify TDK_Package is installed, binary is executable, and all libraries are available |
 | 2 | Stream Provisioning and Configuration |  HLS H.264 AAC stream (`master.m3u8`))<br>must be accessible via HTTPS (`souphttpsrc`))<br>or local file system (`filesrc`))<br>element with `hlsdemux` capable of parsing HLS container `video_src_url_hls` must be configured in `MediaValidationVariables.py` as `test_streams_base_path + "HLS_H264_AAC/master.m3u8"`  | Verify HLS stream is accessible and contains valid H.264 and AAC representations Verify `video_src_url_hls` resolves to valid HLS location with correct codec support |
-|  3  |  Playback Timeout Configuration  |  `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured (default: 10 seconds) in Video_Accelerator.config or RPI-Client.config  | Verify timeout configured for standard playback (10 seconds); Verify timeout configured for standard playback (10 seconds); Verify `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` is set to 10 seconds in configuration file; Verify timeout is set to required value in configuration file |
+|  3  |  Playback Timeout Configuration  |  `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured (default: 10 seconds) in IPSTB.config or RPI.config  | Verify timeout configured for standard playback (10 seconds); Verify timeout configured for standard playback (10 seconds); Verify `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` is set to 10 seconds in configuration file; Verify timeout is set to required value in configuration file |
 | 4 | Platform-Specific Environment Variables | Platform-specific environment variables (`WAYLAND_DISPLAY`, `XDG_RUNTIME_DIR`, `LD_PRELOAD` with vendor libraries, `GST_PLUGIN_PATH`) must be defined in `/opt/TDK/TDK.env` | Verify `/opt/TDK/TDK.env` exists and contains all required environment variables |
 
 ## Test Steps
@@ -37,7 +37,7 @@ Validate H.264 video codec with AAC audio using HLS streaming. Initialize playbi
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

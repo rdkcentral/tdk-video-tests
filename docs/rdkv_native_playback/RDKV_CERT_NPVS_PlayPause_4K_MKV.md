@@ -40,7 +40,7 @@ Validate play-pause-resume state transitions during MKV AV1 4K playback with wes
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

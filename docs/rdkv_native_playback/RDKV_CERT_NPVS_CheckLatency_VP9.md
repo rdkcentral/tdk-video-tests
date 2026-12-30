@@ -20,7 +20,7 @@ Measure playback latency from pipeline PLAYING state to first frame rendering on
 |----|-----------|------------------|-----------------|  
 | 1 | TDK Package Installation | TDK_Package must be installed on the Device Under Test (DUT) with `tdk_mediapipelinetests` binary and all dependent libraries | Verify TDK_Package is installed, binary is executable, and all libraries are available |
 | 2 | Stream Provisioning and Configuration | VP9/OPUS stream must be accessible via HTTP/HTTPS or filesrc, configured at `test_streams_base_path + "DASH_VP9_OPUS_WebM/master.mpd"` in MediaValidationVariables.py<br> Stream variable `video_src_url_vp9` must be configured with this path<br> (DASH MPD with WebM segments, 1080p, 5+ mins) | Verify DASH VP9/OPUS stream is accessible and parseable, `video_src_url_vp9` resolves to valid, accessible stream with valid segments |
-| 3 | Playback Timeout Configuration | `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured with required timeout value (default: 10 seconds) in Video_Accelerator.config or RPI-Client.config | Verify timeout is set to required value in configuration file |
+| 3 | Playback Timeout Configuration | `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured with required timeout value (default: 10 seconds) in IPSTB.config or RPI.config | Verify timeout is set to required value in configuration file |
 | 4 | Platform-Specific Environment Variables | Platform-specific environment variables (`WAYLAND_DISPLAY`, `XDG_RUNTIME_DIR`, `LD_PRELOAD` with vendor libraries, `GST_PLUGIN_PATH`) must be defined in `/opt/TDK/TDK.env` | Verify `/opt/TDK/TDK.env` exists and contains all required environment variables |
 
 ## Test Steps
@@ -40,7 +40,7 @@ Measure playback latency from pipeline PLAYING state to first frame rendering on
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 5 mins
 

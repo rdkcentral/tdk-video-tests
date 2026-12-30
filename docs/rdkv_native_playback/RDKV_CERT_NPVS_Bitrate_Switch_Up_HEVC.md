@@ -41,7 +41,7 @@ Test to verify adaptive bitrate upgrade capability during DASH stream playback o
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 7 mins
 

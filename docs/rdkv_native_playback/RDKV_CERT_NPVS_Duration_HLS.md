@@ -38,7 +38,7 @@ Query and validate H.264/AAC HLS stream duration using with parameter on playbin
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 5 mins
 

@@ -38,7 +38,7 @@ Test to verify video buffer underflow signal detection and audio-only playback r
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

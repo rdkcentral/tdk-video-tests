@@ -36,7 +36,7 @@ Test to verify video buffer underflow signal detection capability on westerossin
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

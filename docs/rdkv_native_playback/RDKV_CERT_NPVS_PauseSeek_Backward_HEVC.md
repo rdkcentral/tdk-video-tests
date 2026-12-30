@@ -1,4 +1,4 @@
-﻿## TestCase ID
+## TestCase ID
 RDKV_NATIVE_PLAYBACK_157
 
 ## TestCase Name
@@ -37,7 +37,7 @@ Validate pause and backward seek operation on HEVC (H.265) encoded DASH video st
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

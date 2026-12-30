@@ -48,9 +48,9 @@
   <skip>false</skip>
   <!--  -->
   <box_types>
-    <box_type>RPI-Client</box_type>
+    <box_type>RPI</box_type>
     <!--  -->
-    <box_type>Video_Accelerator</box_type>
+    <box_type>IPSTB</box_type>
     <!--  -->
   </box_types>
   <rdk_versions>
@@ -61,7 +61,7 @@
     <test_case_id>rdkv_Telemetry_01</test_case_id>
     <test_objective>To verify the telemetry2_0 process and service is running in DUT</test_objective>
     <test_type>Positive</test_type>
-    <test_setup>Video Accelerator, RPI</test_setup>
+    <test_setup>IPSTB, RPI</test_setup>
     <pre_requisite>SSH_METHOD, SSH_USERNAME  and SSH_PASSWORD  must be configured in device config file</pre_requisite>
     <api_or_interface_used></api_or_interface_used>
     <input_parameters></input_parameters>

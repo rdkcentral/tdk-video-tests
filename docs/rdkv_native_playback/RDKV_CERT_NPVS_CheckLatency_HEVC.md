@@ -40,7 +40,7 @@ Measure playback latency from pipeline PLAYING state to first frame rendering on
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 5 mins
 

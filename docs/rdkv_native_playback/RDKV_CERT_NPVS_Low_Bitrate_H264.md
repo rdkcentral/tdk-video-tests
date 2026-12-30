@@ -20,7 +20,7 @@ Validate H.264 video playback at low bitrate using playbin element with westeros
 | 1 | TDK Package Installation | TDK_Package must be installed on the Device Under Test (DUT) with `tdk_mediapipelinetests` binary and all dependent GStreamer libraries including H.264 decoder | Verify TDK_Package is installed, binary is executable, all libraries are available, H.264 decoder plugins loaded |
 | 2 | Stream Provisioning and Configuration |  DASH stream with H.264 video at low bitrate must be accessible via HTTP/HTTPS (`souphttpsrc`))<br>or local file system (`filesrc`). Stream file path configured as `video_src_url_bitrate_h264` in MediaValidationVariables.py (external stream). Stream contains H.264 video at low bitrate (300 kbps))<br>and AAC audio (Fixed properties for all devices: connection_speed=300 kbps, height=180))<br>Stream variable `video_src_url_bitrate_h264` configured in `MediaValidationVariables.py` with external DASH stream URL containing H.264 video at low bitrate. Fixed connection_speed=300 kbps and height=180 properties applied uniformly across all supported models  | Verify DASH stream accessible with low bitrate capability, dashdemux available for MPD parsing at 300 kbps and 180p resolution Verify `video_src_url_bitrate_h264` resolves to valid external DASH manifest with fixed connection_speed=300, height=180 applied to all devices |
 | 3 | Playback Timeout and AV Status Configuration | `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured (default: 10 seconds) in device config file | Verify timeout is set to minimum 10 seconds |
-| 4 | Platform-Specific Environment Variables |  Platform-specific environment variables (`WAYLAND_DISPLAY`, `XDG_RUNTIME_DIR`, `LD_PRELOAD` with vendor H.264 decoder libraries, `GST_PLUGIN_PATH`))<br>must be defined in `/opt/TDK/TDK.env` for low-bitrate H.264 playback support on Video_Accelerator and RPI-Client devices  | Verify `/opt/TDK/TDK.env` exists with all required environment variables for H.264 decoding at 180p resolution |
+| 4 | Platform-Specific Environment Variables |  Platform-specific environment variables (`WAYLAND_DISPLAY`, `XDG_RUNTIME_DIR`, `LD_PRELOAD` with vendor H.264 decoder libraries, `GST_PLUGIN_PATH`))<br>must be defined in `/opt/TDK/TDK.env` for low-bitrate H.264 playback support on IPSTB and RPI devices  | Verify `/opt/TDK/TDK.env` exists with all required environment variables for H.264 decoding at 180p resolution |
 
 ## Test Steps
 
@@ -38,7 +38,7 @@ Validate H.264 video playback at low bitrate using playbin element with westeros
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 5 mins
 

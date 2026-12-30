@@ -38,7 +38,7 @@ Query and validate 4K MKV stream duration using with parameter on playbin elemen
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 5 mins
 

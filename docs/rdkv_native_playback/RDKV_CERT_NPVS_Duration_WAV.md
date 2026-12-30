@@ -38,7 +38,7 @@ Validate stream duration retrieval and accuracy for WAV audio format duration qu
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 **Estimated Duration:** 5 mins
 
 **Priority:** High

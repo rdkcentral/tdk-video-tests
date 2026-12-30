@@ -20,7 +20,7 @@ Validate H.264 video playback at standard bitrate using playbin element with wes
 | 1 | TDK Package Installation | TDK_Package must be installed on the Device Under Test (DUT) with `tdk_mediapipelinetests` binary and all dependent GStreamer libraries including H.264 decoder | Verify TDK_Package is installed, binary is executable, all libraries are available, H.264 decoder plugins loaded |
 | 2 | Stream Provisioning and Configuration |  H.264 DASH stream configured for standard bitrate must be accessible via HTTP/HTTPS (`souphttpsrc`))<br>or local file system (`filesrc`). Stream file path configured as `video_src_url_bitrate_h264` in MediaValidationVariables.py (external stream). Fixed device properties applied: connection_speed=5000 kbps, height=720 (uniform across all device types))<br>Stream variable `video_src_url_bitrate_h264` configured in `MediaValidationVariables.py` with external DASH stream URL containing H.264 standard-bitrate stream. Fixed connection_speed=5000 kbps and height=720 properties must be applied uniformly across all supported models  | Verify H.264 standard-bitrate stream file is accessible and readable with 720p resolution for all device types Verify `video_src_url_bitrate_h264` resolves to valid external H.264 standard-bitrate stream with connection_speed=5000 and height=720 applied to all devices |
 | 3 | Playback Timeout and AV Status Configuration | `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured (default: 10 seconds) in device config file | Verify timeout is set to minimum 10 seconds |
-| 4 | Platform-Specific Environment Variables |  Platform-specific environment variables (`WAYLAND_DISPLAY`, `XDG_RUNTIME_DIR`, `LD_PRELOAD` with vendor H.264 decoder libraries, `GST_PLUGIN_PATH`))<br>must be defined in `/opt/TDK/TDK.env` for standard-bitrate H.264 playback support on Video_Accelerator and RPI-Client devices  | Verify `/opt/TDK/TDK.env` exists with all required environment variables for H.264 decoding at 720p resolution |
+| 4 | Platform-Specific Environment Variables |  Platform-specific environment variables (`WAYLAND_DISPLAY`, `XDG_RUNTIME_DIR`, `LD_PRELOAD` with vendor H.264 decoder libraries, `GST_PLUGIN_PATH`))<br>must be defined in `/opt/TDK/TDK.env` for standard-bitrate H.264 playback support on IPSTB and RPI devices  | Verify `/opt/TDK/TDK.env` exists with all required environment variables for H.264 decoding at 720p resolution |
 
 ## Test Steps
 
@@ -38,7 +38,7 @@ Validate H.264 video playback at standard bitrate using playbin element with wes
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 5 mins
 

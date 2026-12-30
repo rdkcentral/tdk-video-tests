@@ -37,7 +37,7 @@ Validate pause and forward seek operation on HEVC (H.265) encoded video streams 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

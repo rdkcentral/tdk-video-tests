@@ -38,7 +38,7 @@ Test to verify backward seek operation on AAC MP4 audio stream to seek to specif
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 3 mins
 

@@ -38,7 +38,7 @@ Test to verify if dynamic audio codec switching (DDP51 to HEAAC) is possible whi
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

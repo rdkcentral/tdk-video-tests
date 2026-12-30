@@ -1,4 +1,4 @@
-﻿## TestCase ID
+## TestCase ID
 RDKV_NATIVE_PLAYBACK_163
 
 ## TestCase Name
@@ -37,7 +37,7 @@ Validate pause and forward seek operation on H264 encoded 25fps DASH video strea
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Priority:** High
 

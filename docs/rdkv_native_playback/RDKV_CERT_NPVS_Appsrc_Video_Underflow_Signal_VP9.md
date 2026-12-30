@@ -39,7 +39,7 @@ Test to verify the presence of `buffer-underflow-callback` signal when Appsrc bu
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

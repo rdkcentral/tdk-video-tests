@@ -38,7 +38,7 @@ Test to verify backward seek operation on PCM WAV audio/x-wav stream to seek to 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

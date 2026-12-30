@@ -38,7 +38,7 @@ Validate MKV streaming format parsing and pipeline initialization. Validate stre
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 5 mins
 

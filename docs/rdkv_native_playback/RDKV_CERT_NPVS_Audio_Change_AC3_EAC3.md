@@ -38,7 +38,7 @@ Test to verify if dynamic audio codec switching (AC3 to EAC3) is possible while 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 

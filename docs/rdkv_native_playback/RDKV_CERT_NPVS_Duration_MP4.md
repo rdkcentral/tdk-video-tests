@@ -38,7 +38,7 @@ Validate stream duration retrieval and accuracy for MP4 container format duratio
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator, RPI-Client
+**Supported Models:** IPSTB, RPI
 
 **Estimated Duration:** 5 mins
 

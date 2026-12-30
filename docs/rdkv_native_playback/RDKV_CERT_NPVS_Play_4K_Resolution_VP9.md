@@ -19,7 +19,7 @@ Validate 4K (3840�2160) resolution playback function with VP9 video codec and 
 |----|-----------|------------------|-----------------|  
 | 1 | TDK Package Installation | TDK_Package must be installed on the Device Under Test (DUT) with `tdk_mediapipelinetests` binary and all dependent libraries | Verify TDK_Package is installed, binary is executable, and all libraries are available |
 | 2 | Stream Provisioning and Configuration |  WebM VP9 OPUS stream (`TDK_Asset_Sunrise_VP9_2160p.webm`))<br>must be accessible via HTTPS (`souphttpsrc`))<br>or local file system (`filesrc`))<br>element with `matroskademux` capable of parsing WebM container `video_src_url_4k_vp9` must be configured in `MediaValidationVariables.py` as `test_streams_base_path + "TDK_Asset_Sunrise_VP9_2160p.webm"`  | Verify WebM stream is accessible and contains valid VP9 and OPUS representations Verify `video_src_url_4k_vp9` resolves to valid WebM location with correct codec support |
-|  3  |  Playback Timeout Configuration  |  `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured (default: 10 seconds) in Video_Accelerator.config or RPI-Client.config  | Verify timeout configured for standard playback (10 seconds); Verify timeout configured for standard playback (10 seconds); Verify timeout is set to required value (minimum 10 seconds for 4K VP9 state management validation) |
+|  3  |  Playback Timeout Configuration  |  `NATIVE_PLAYBACK_MEDIAPLAYBACK_TIMEOUT` must be configured (default: 10 seconds) in IPSTB.config or RPI.config  | Verify timeout configured for standard playback (10 seconds); Verify timeout configured for standard playback (10 seconds); Verify timeout is set to required value (minimum 10 seconds for 4K VP9 state management validation) |
 | 4 | Platform-Specific Environment Variables | Platform-specific environment variables (`WAYLAND_DISPLAY`, `XDG_RUNTIME_DIR`, `LD_PRELOAD` with vendor libraries, `GST_PLUGIN_PATH`) must be defined in `/opt/TDK/TDK.env` | Verify `/opt/TDK/TDK.env` exists and contains all required environment variables |
 
 ## Test Steps
@@ -37,7 +37,7 @@ Validate 4K (3840�2160) resolution playback function with VP9 video codec and 
 
 ## Test Attributes
 
-**Supported Models:** Video_Accelerator
+**Supported Models:** IPSTB
 
 **Estimated Duration:** 3 mins
 
