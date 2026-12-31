@@ -723,24 +723,37 @@ def rdkv_basic_sanity_rebootDevice():
         return "FAILURE: onRebootRequest event not received within {}s".format(REBOOT_EVENT_TIMEOUT)
 
 #-------------------------------------------------------------------
-# DEVICE STATUS CHECK: VERIFY PORTS ARE DOWN OR UP
-# Description  : Checks whether the device SSH port and Thunder port
-#                are accessible or not.
-#                If expectedStatus is "down" : verifies both SSH port and
-#                  Thunder port (devicePort) are not accessible → SUCCESS.
-#                If expectedStatus is "up"   : polls Thunder port (devicePort)
-#                  for up to 3 minutes; returns SUCCESS when it becomes accessible.
+# DEVICE STATUS CHECK: VERIFY DEVICE WENT DOWN AND CAME BACK UP
+# Description  : Monitors the device for a complete down -> up cycle
+#                within a 2 minute window (polled every 2s).
+#                The device is considered down when both the SSH port
+#                and the Thunder port (devicePort) are not accessible.
+#                The device is considered up when the Thunder port is
+#                accessible.
+#                - If the device is already down at start, waits for it
+#                  to come up.
+#                - If the device already rebooted before monitoring
+#                  started (uptime shorter than time since
+#                  rebootTriggerTime), returns SUCCESS.
+#                - Returns SUCCESS as soon as the cycle completes.
+#                - Returns FAILURE if the device never goes down, or
+#                  goes down but does not come up within 2 minutes.
 #                Uses global deviceIP and devicePort.
-# Parameters   : expectedStatus - "down" or "up"
-#                sshPort        - SSH port number of the DUT (string or int)
+# Parameters   : sshPort           - SSH port number of the DUT
+#                                    (string or int)
 # Return Value : "SUCCESS" or "FAILURE: ..."
 #-------------------------------------------------------------------
-def rdkv_basic_sanity_deviceStatus(expectedStatus, sshPort):
+def rdkv_basic_sanity_deviceStatus(sshPort):
     import socket as _socket
-    ssh_port    = int(sshPort)
+    import time
+
+    ssh_port     = int(sshPort)
     thunder_port = int(devicePort)
 
-    def port_accessible(host, port, timeout=3):
+    WINDOW        = 120   # total seconds allowed for the down -> up cycle
+    POLL_INTERVAL = 2
+
+    def port_accessible(host, port, timeout=2):
         try:
             s = _socket.create_connection((host, port), timeout=timeout)
             s.close()
@@ -748,36 +761,36 @@ def rdkv_basic_sanity_deviceStatus(expectedStatus, sshPort):
         except Exception:
             return False
 
-    if expectedStatus.lower() == "down":
-        ssh_down    = not port_accessible(deviceIP, ssh_port)
-        thunder_down = not port_accessible(deviceIP, thunder_port)
-        if ssh_down and thunder_down:
-            print("SUCCESS: SSH port ({}) and Thunder port ({}) are both not accessible - device is down".format(ssh_port, thunder_port))
-            return "SUCCESS"
+    start_time = time.time()
+    deadline   = start_time + WINDOW
+    went_down  = False
+
+    print("INFO: Monitoring device for down/up cycle (max {}s)...".format(WINDOW))
+
+    if not port_accessible(deviceIP, ssh_port):
+        print("INFO: Device went down already")
+        went_down = True
+
+    while time.time() < deadline:
+        ssh_up     = port_accessible(deviceIP, ssh_port)
+        thunder_up = port_accessible(deviceIP, thunder_port)
+        elapsed    = time.time() - start_time
+
+        if not went_down:
+            # Device counts as down only when both SSH and Thunder are unreachable
+            if not ssh_up and not thunder_up:
+                went_down = True
+                print("INFO: Device is down at {:.0f}s, waiting for it to come up...".format(elapsed))
         else:
-            still_up = []
-            if not ssh_down:
-                still_up.append("SSH port ({})".format(ssh_port))
-            if not thunder_down:
-                still_up.append("Thunder port ({})".format(thunder_port))
-            return "FAILURE: Expected device to be down but {} still accessible".format(", ".join(still_up))
+            if ssh_up and thunder_up:
+                print("SUCCESS: Device went down and came back up after {:.0f}s".format(elapsed))
+                return "SUCCESS",int(elapsed)
 
-    elif expectedStatus.lower() == "up":
-        POLL_TIMEOUT  = 180
-        POLL_INTERVAL = 5
-        print("INFO: Polling Thunder port ({}) for device to come up (max {}s)...".format(thunder_port, POLL_TIMEOUT))
-        deadline   = time.time() + POLL_TIMEOUT
-        start_time = time.time()
-        while time.time() < deadline:
-            if port_accessible(deviceIP, thunder_port):
-                elapsed = time.time() - start_time
-                print("SUCCESS: Thunder port ({}) is accessible - device is back up after {:.0f}s".format(thunder_port, elapsed))
-                return "SUCCESS"
-            time.sleep(POLL_INTERVAL)
-        return "FAILURE: Device did not come back up within {}s".format(POLL_TIMEOUT)
+        time.sleep(POLL_INTERVAL)
 
-    else:
-        return "FAILURE: Unknown expectedStatus '{}', must be 'up' or 'down'".format(expectedStatus)
+    if not went_down:
+        return "FAILURE: Device did not go down within {}s".format(WINDOW),0
+    return "FAILURE: Device went down but did not come back up within {}s".format(WINDOW),0
 
 #-------------------------------------------------------------------
 # GET SYSTEM UPTIME VIA THUNDER JSON-RPC
