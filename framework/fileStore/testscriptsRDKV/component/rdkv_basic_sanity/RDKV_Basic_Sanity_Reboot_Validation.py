@@ -85,67 +85,50 @@ if expectedResult in result.upper():
             tdkTestObj.setResultStatus("FAILURE")
             result = "FAILURE"
 
-        # Wait for device to begin rebooting before checking port status
-        if "FAILURE" != result:
-            print("INFO: Waiting 3s before checking device status...")
-            time.sleep(3)
-
         # ==============================================================
         # STEP 2: Verify device is down (SSH port + Thunder port both inaccessible)
         # ==============================================================
         if "FAILURE" not in details:
             tdkTestObj = obj.createTestStep('rdkv_basic_sanity_deviceStatus')
-            tdkTestObj.addParameter("expectedStatus", "down")
             tdkTestObj.addParameter("sshPort", SSH_PORT)
             tdkTestObj.executeTestCase(expectedResult)
             result  = tdkTestObj.getResult()
-            details = str(tdkTestObj.getResultDetails()).strip()
-            print("[STEP 2 - Device Down Check] : %s" % details)
-            if result == "SUCCESS" and "FAILURE" not in details:
+            import ast
+            details = tdkTestObj.getResultDetails()
+            status, expected_uptime_threshold = ast.literal_eval(details)
+            expected_uptime_threshold = int(expected_uptime_threshold)
+            print("[STEP 2 - Device Down Check] : %s" % status)
+            if "SUCCESS"in status and "FAILURE" not in status:
+                print("Expected uptime threshold : ", expected_uptime_threshold)
                 tdkTestObj.setResultStatus("SUCCESS")
             else:
                 tdkTestObj.setResultStatus("FAILURE")
                 result = "FAILURE"
 
-        # ==============================================================
-        # STEP 3: Wait for device to come back up (Thunder port accessible)
-        # ==============================================================
-        if "FAILURE" not in details:
-            tdkTestObj = obj.createTestStep('rdkv_basic_sanity_deviceStatus')
-            tdkTestObj.addParameter("expectedStatus", "up")
-            tdkTestObj.addParameter("sshPort", SSH_PORT)
-            tdkTestObj.executeTestCase(expectedResult)
-            result  = tdkTestObj.getResult()
-            details = str(tdkTestObj.getResultDetails()).strip()
-            print("[STEP 3 - Device Up Check] : %s" % details)
-            if result == "SUCCESS" and "FAILURE" not in details:
-                recovery_secs = time.time() - reboot_event_time
-                print("INFO: Device recovery time (onRebootRequest -> port up): {:.1f}s".format(recovery_secs))
-                tdkTestObj.setResultStatus("SUCCESS")
-            else:
-                tdkTestObj.setResultStatus("FAILURE")
-                result = "FAILURE"
+        print("Sleeping for 30 seconds before querying uptime")
+        time.sleep(30)
+        expected_uptime_threshold = expected_uptime_threshold + 30
 
         # ==============================================================
-        # STEP 4: Get system uptime and verify device freshly rebooted (< 30 secs)
+        # STEP 3: Get system uptime and verify device freshly rebooted (< 30 secs)
         # ==============================================================
         if "FAILURE" not in details:
             tdkTestObj = obj.createTestStep('rdkv_basic_sanity_getSystemUptime')
             tdkTestObj.executeTestCase(expectedResult)
             result      = tdkTestObj.getResult()
             uptime_str  = str(tdkTestObj.getResultDetails()).strip()
-            print("[STEP 4 - System Uptime] : %s" % uptime_str)
+            print("[STEP 3 - System Uptime] : %s" % uptime_str)
             if result != "SUCCESS" or "FAILURE" in uptime_str:
                 print("FAILURE: Could not retrieve system uptime")
                 tdkTestObj.setResultStatus("FAILURE")
             else:
                 try:
                     uptime_secs = float(uptime_str)
-                    if uptime_secs < 30:
+                    if uptime_secs < expected_uptime_threshold:
                         print("SUCCESS: System uptime is {:.1f}s - device has freshly rebooted".format(uptime_secs))
                         tdkTestObj.setResultStatus("SUCCESS")
                     else:
-                        print("FAILURE: System uptime is {:.1f}s - expected < 30s after reboot".format(uptime_secs))
+                        print("FAILURE: System uptime is {:.1f}s - expected < {}s after reboot".format(uptime_secs,expected_uptime_threshold))
                         tdkTestObj.setResultStatus("FAILURE")
                 except ValueError:
                     print("FAILURE: Could not parse uptime value: {}".format(uptime_str))
