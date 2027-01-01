@@ -22,8 +22,9 @@ import tdklib;
 import rdkv_performancelib
 import StabilityTestUtility
 from StabilityTestUtility import *
-import FireboltTestVariables
+import AppManagerConfig
 import shutil
+from rdkv_fireboltlib import FIREBOLT_SOURCE
 
 #Test component to be tested
 obj = tdklib.TDKScriptingLibrary("rdkv_firebolt","1",standAlone=True);
@@ -58,15 +59,22 @@ if expectedResult in result.upper():
         if result == "SUCCESS":
             tdkTestObj.setResultStatus("SUCCESS")
             print("Successfully registered the reportid")
-            app_bundle=FireboltTestVariables.firebolt_bundle
-            app_name = FireboltTestVariables.firebolt_app_id
-            app_download_url = FireboltTestVariables.app_download_url
+            app_bundle=AppManagerConfig.firebolt_bundle
+            app_name = AppManagerConfig.firebolt_app_id
+            app_download_url = AppManagerConfig.app_download_url
+            if "TM_URL" in app_download_url:
+                tm_url = obj.url.rstrip("/")
+                if tm_url.endswith("/tdkservice"):
+                    tm_url = tm_url[:-len("/tdkservice")]
+                app_download_url = app_download_url.replace("TM_URL", tm_url)
+            app_download_url = app_download_url.rstrip("/")
             status = rdkv_performancelib.rdkservice_install_launch_app(obj, app_bundle, app_name,app_download_url)
             if status == "SUCCESS":
                 print("Successfully launched the app and started the test")
                 tdkTestObj.setResultStatus("SUCCESS")
                 time.sleep(10)
-                report_path = obj.realpath+"/fileStore/" + FireboltTestVariables.reports_directory
+                app_root = (FIREBOLT_SOURCE.parent / "firebolt_webapp").resolve()
+                report_path = app_root / "firebolt_certification_report" / "reports"
                 print(report_path)
                 report_name_prefix = "tdk_%s" % (obj.execID)
                 found = []
@@ -84,7 +92,7 @@ if expectedResult in result.upper():
                     for report in found:
                         if report.lower().endswith((".html", ".xlsx")):
                             destination = "%s_%s" % (download_path, os.path.basename(report))
-                            shutil.copy(report, destination)
+                            shutil.move(report, destination)
                             print("Copied %s to %s" % (report, destination))
                 else:
                     print("No report with prefix %s found in %s" % (report_name_prefix, report_path))
